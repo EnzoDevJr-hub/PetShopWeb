@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PetShop - Clientes e Pets</title>
+<link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+<header><h1>PetShop</h1><nav><a href="index.html">Agenda</a><a href="clientes.html">Clientes e Pets</a><a href="agendar.html">Agendar</a></nav></header>
+<main>
+<div class="colunas">
+  <section>
+    <h2>Novo cliente</h2>
+    <form id="formCliente" novalidate>
+      <label for="cNome">Nome</label>
+      <input id="cNome" type="text">
+      <span class="erro" id="erroCNome"></span>
+      <label for="cTel">Telefone</label>
+      <input id="cTel" type="tel" placeholder="(13) 99999-0000">
+      <span class="erro" id="erroCTel"></span>
+      <button type="submit">Cadastrar cliente</button>
+    </form>
+    <ul id="listaClientes"></ul>
+  </section>
+  <section>
+    <h2>Novo pet</h2>
+    <form id="formPet" novalidate>
+      <label for="pNome">Nome do pet</label>
+      <input id="pNome" type="text">
+      <span class="erro" id="erroPNome"></span>
+      <label for="pPorte">Porte</label>
+      <select id="pPorte">
+        <option value="PEQUENO">Pequeno</option>
+        <option value="MEDIO">Médio</option>
+        <option value="GRANDE">Grande</option>
+      </select>
+      <label for="pDono">Dono</label>
+      <select id="pDono"></select>
+      <span class="erro" id="erroPDono"></span>
+      <button type="submit">Cadastrar pet</button>
+    </form>
+    <ul id="listaPets"></ul>
+  </section>
+</div>
+</main>
+<script src="js/api.js"></script>
+<script src="js/validacao.js"></script>
+<script src="js/clientes.js"></script>
+</body>
+</html>

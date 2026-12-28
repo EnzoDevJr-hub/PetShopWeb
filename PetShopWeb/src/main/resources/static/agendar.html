@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PetShop - Agendar</title>
+<link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+<header><h1>PetShop</h1><nav><a href="index.html">Agenda</a><a href="clientes.html">Clientes e Pets</a><a href="agendar.html">Agendar</a></nav></header>
+<main>
+<h2>Novo agendamento</h2>
+<form id="formAgenda" novalidate>
+  <label for="pet">Pet</label>
+  <select id="pet"></select>
+  <span class="erro" id="erroPet"></span>
+  <label for="servico">Serviço</label>
+  <select id="servico">
+    <option value="BANHO">Banho</option>
+    <option value="TOSA">Tosa</option>
+    <option value="CONSULTA">Consulta</option>
+  </select>
+  <label for="data">Data</label>
+  <input type="date" id="data">
+  <span class="erro" id="erroData"></span>
+  <label for="hora">Hora (08:00 às 18:00)</label>
+  <input type="time" id="hora" min="08:00" max="18:00" step="1800">
+  <span class="erro" id="erroHora"></span>
+  <p class="preco">Valor: <strong id="preco">-</strong></p>
+  <button type="submit">Agendar</button>
+  <p id="mensagem" class="aviso" hidden></p>
+</form>
+</main>
+<script src="js/api.js"></script>
+<script src="js/validacao.js"></script>
+<script src="js/agendar.js"></script>
+</body>
+</html>

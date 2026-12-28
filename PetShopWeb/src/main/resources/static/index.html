@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PetShop - Agenda</title>
+<link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+<header><h1>PetShop</h1><nav><a href="index.html">Agenda</a><a href="clientes.html">Clientes e Pets</a><a href="agendar.html">Agendar</a></nav></header>
+<main>
+<h2>Agenda do dia</h2>
+<div class="barra"><label for="dia">Dia</label><input type="date" id="dia"></div>
+<table>
+  <thead><tr><th>Hora</th><th>Pet</th><th>Dono</th><th>Serviço</th><th>Valor</th><th></th></tr></thead>
+  <tbody id="lista"></tbody>
+</table>
+<p id="vazio" class="aviso" hidden>Nenhum agendamento neste dia.</p>
+</main>
+<script src="js/api.js"></script>
+<script src="js/validacao.js"></script>
+<script src="js/agenda.js"></script>
+</body>
+</html>
